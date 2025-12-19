@@ -1,0 +1,38 @@
+.el-dialog{
+  border-radius: 4px;
+}
+.el-dialog__header {
+  padding: 12px;
+  border-radius: 4px 4px 0 0;
+  background: none;
+  border-bottom: 1px solid #eee;
+}
+.el-dialog__title {
+  font-size: 14px;
+}
+.el-dialog__body {
+  padding: 20px 20px 12px!important
+}
+.el-dialog__footer {
+  background: #F3F9FF;
+  border-radius: 4px;
+  padding: 14px 0;
+  text-align: center;
+  border-top: 1px solid #eee;
+}
+/deep/ .el-form {
+  .el-form-item__label, .el-input__inner {
+      font-size: 12px;
+  }
+  input::-webkit-input-placeholder{
+      font-size: 12px;
+  }
+  textarea::-webkit-input-placeholder{
+      font-size: 12px;
+  }
+}
+.el-button {
+  border-radius: 4px;
+}
+
+

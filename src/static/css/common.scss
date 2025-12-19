@@ -1,0 +1,300 @@
+
+.flex {
+  display: flex;
+  &--row {
+    flex-direction: row;
+  }
+  &--column {
+    flex-direction: column;
+  }
+  &__grow-1 {
+    flex-grow: 1;
+  }
+  &__shrink-0 {
+    flex-shrink: 0;
+  }
+  &--center {
+    align-items: center;
+    justify-content: center;
+  }
+  &--align-center {
+    align-items: center;
+  }
+  &--justify-center {
+    justify-content: center;
+  }
+  &--justify-between {
+    justify-content: space-between;
+  }
+}
+
+.lh-1 {
+  line-height: 1;
+}
+.main-wrap {
+  margin-top: -10px !important;
+}
+
+@for $idx from 10 through 40 {
+  .size {
+    &-#{$idx} {
+      font-size: #{$idx}px;
+    }
+  }
+}
+
+
+.text {
+  &-center {
+    text-align: center;
+  }
+  &-right {
+    text-align: right;
+  }
+}
+
+.white {
+  color: $white;
+}
+
+.black {
+  color: $black;
+}
+
+.c {
+  &-qq {
+    color: $cQQ;
+  }
+  &-333 {
+    color: $c333;
+  }
+  &-666 {
+    color: $c666;
+  }
+  &-999 {
+    color: $c999;
+  }
+  &-ccc {
+    color: $cccc;
+  }
+  &-eee {
+    color: $ceee;
+  }
+  &-red {
+    color: $cRed;
+  }
+  &-main {
+    color: $cMain;
+  }
+  &-pink {
+    color: $cPink;
+  }
+  &-green {
+    color: $cGreen;
+  }
+  &-weibo {
+    color: $cWeibo;
+  }
+  &-orange {
+    color: $cOrange;
+  }
+  &-wechat {
+    color: $cWechat;
+  }
+  &-f3f9ff {
+    color: $cf3f9ff;
+  }
+  &-eaecf0 {
+    color: $ceaecf0;
+  }
+}
+
+.bg {
+  &-white {
+    background: $white;
+  }
+  &-content {
+    background: $cContent;
+  }
+}
+
+.table-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  background: #F3F9FF;
+  border: 1px solid $bor-table;
+  border-bottom: 0;
+  &__left {
+    font-size: 14px;
+    color: $cMain;
+    padding: 5px 10px;
+    background: #E3F1FF;
+    width: 75%;
+    span + span {
+      margin-left: 20px;
+    }
+    i:first-child {
+      margin-right: 5px;
+    }
+  }
+}
+
+.remarks-label {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  &__left {
+    font-size: 14px;
+    color: $color-warning;
+    padding: 5px 10px;
+    background: rgba($color: $color-warning, $alpha: .2);
+    i:first-child {
+      margin-right: 5px;
+    }
+  }
+  &__right {
+    flex-shrink: 0;
+  }
+}
+
+.table {
+  &__wrapper {
+    position: relative;
+    margin-top: 20px;
+    border: 1px solid #EBEEF5;
+  }
+  &__page {
+    padding: 20px;
+  }
+  &__empty {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+}
+
+.user {
+  &__img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: no-repeat center;
+    background-size: cover;
+  }
+  &__name {
+    max-width: 6em;
+    line-height: 30px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+  }
+  &__label {
+    display: inline-block;
+    font-size: 12px;
+    //color: $white;
+    padding: 0 5px;
+    line-height: 1.2;
+    border-radius: 2px;
+    background: $color-user-label;
+  }
+}
+
+
+
+/* 浮动 */
+.fl{
+  float: left;
+}
+.fr{
+  float: right;
+}
+/* 清除浮动 */
+.clear:after{
+  display:block;
+  content:"";
+  clear:both;
+  visibility:hidden;
+  height:0;
+}
+.clear{zoom:1;}
+
+
+/* 鼠标指针 */
+/* 手 */
+.pointer{
+  cursor: pointer;
+}
+/* 禁止 */
+.no-click{
+  cursor: no-drop;
+}
+
+/* 位置 */
+.mt10{
+  margin-top: 10px;
+}
+.mt20{
+  margin-top: 20px;
+}
+.mt30{
+  margin-top: 30px;
+}
+.ml10{
+  margin-left: 10px;
+}
+.ml20{
+  margin-left: 20px;
+}
+.ml30{
+  margin-left: 30px;
+}
+.mr10{
+  margin-right: 10px;
+}
+.mr20{
+  margin-right: 20px;
+}
+.mr30{
+  margin-right: 30px;
+}
+.mt10{
+  margin-top: 10px;
+}
+.mt20{
+  margin-top: 20px;
+}
+.mt30{
+  margin-top: 30px;
+}
+.mb10{
+  margin-bottom: 10px;
+}
+.mb20{
+  margin-bottom: 20px;
+}
+.mb30{
+  margin-bottom: 30px;
+}
+
+
+.link{
+  color: $cMain;
+  cursor: pointer;
+  margin: 0 4px;
+}
+.nolink{
+  color: #ccc;
+  cursor: no-drop;
+  margin: 0 4px;
+}
+
+.text-overflow {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
